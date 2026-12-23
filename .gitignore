@@ -1,0 +1,17 @@
+.DS_Store
+*.RfxChain
+*.wav
+*.WAV
+*.flac
+*.mp3
+*.m4a
+*.aif
+*.aiff
+*.rpp
+*.RPP
+*.RPP-bak
+*.reapeaks
+Media/
+Backups/
+Renders/
+*.bundle

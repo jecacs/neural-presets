@@ -1,0 +1,3 @@
+*.xml binary
+*.md text eol=lf
+SHA256SUMS text eol=lf
