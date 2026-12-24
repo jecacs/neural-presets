@@ -1,15 +1,16 @@
 # Neural DSP Guitar Presets
 
-Six guitar tones inspired by Pantera and Pink Floyd. I dialed them in on my **Carvin DC800 with EMG pickups** using Archetype Nolly X and Archetype Misha Mansoor X.
+Seven guitar tones inspired by Mastodon, Pantera and Pink Floyd. I dialed them in on my **Carvin DC800 with EMG pickups** using Archetype Nolly X and Archetype Misha Mansoor X.
 
-[**Download all six presets (ZIP)**](https://github.com/jecacs/neural-presets/archive/refs/heads/main.zip) · [How to import](#how-to-import)
+[**Download all presets (ZIP)**](https://github.com/jecacs/neural-presets/archive/refs/heads/main.zip) · [How to import](#how-to-import)
 
 ## Pick a tone
 
-You only need the plugin listed for your preset. All six use built-in cabinets and effects, so you can play them without external impulse responses or a DAW.
+You only need the plugin listed for your preset. All presets use built-in cabinets and effects, so you can play them without external impulse responses or a DAW.
 
 | Artist | Song | Plugin | Preset | Sound |
 | --- | --- | --- | --- | --- |
+| Mastodon | The Last Baron | Nolly X | [The Last Baron - Outro Solo](Mastodon/nolly/The%20Last%20Baron/The%20Last%20Baron%20-%20Outro%20Solo.xml) | Bright lead with pronounced upper mids, long sustain and reverb |
 | Pantera | Domination | Nolly X | [Domination Rhythm](Pantera/nolly/Domination/Domination%20Rhythm.xml) | Dry rhythm for the intro riff |
 | Pantera | 10's | Nolly X | [10's Solo](Pantera/nolly/10%27s/10%27s%20Solo.xml) | Lead with 343 ms delay and reverb |
 | Pantera | Cowboys From Hell | Nolly X | [CFH - Solo](Pantera/nolly/Cowboys%20From%20Hell/CFH%20-%20Solo.xml) | Lead with 285 ms delay and reverb |

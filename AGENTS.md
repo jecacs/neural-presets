@@ -28,7 +28,7 @@ The standalone app and VST3 for the same product share the User library. Copy ea
 ## Install on macOS
 
 1. Confirm the matching product is installed. Search its User folder and subfolders for the same preset. Skip byte-identical copies. Preserve files with different settings and report the conflict.
-2. To reproduce the original layout, put `Domination Rhythm.xml` and `10's Solo.xml` in the Nolly X `User/Pantera/` subfolder. Create that subfolder if needed. Put the remaining presets directly in the matching product's User folder.
+2. To reproduce the original layout in Nolly X, put `The Last Baron - Outro Solo.xml` in `User/Mastodon/` and both `Domination Rhythm.xml` and `10's Solo.xml` in `User/Pantera/`. Create these subfolders if needed. Put the remaining presets directly in the matching product's User folder.
 3. Copy without overwriting and compare the bytes. This example installs Time Solo from the repository root.
 
    ```sh
@@ -48,6 +48,6 @@ The standalone app and VST3 for the same product share the User library. Copy ea
 - Before publishing, check for personal file paths in presets, verify that the commit uses the intended public identity and update the README and checksums.
 
 ```sh
-find Pantera "Pink Floyd" -type f -name '*.xml' -exec shasum -a 256 {} + | LC_ALL=C sort -k 2 > SHA256SUMS
+find Mastodon Pantera "Pink Floyd" -type f -name '*.xml' -exec shasum -a 256 {} + | LC_ALL=C sort -k 2 > SHA256SUMS
 shasum -a 256 -c SHA256SUMS
 ```
